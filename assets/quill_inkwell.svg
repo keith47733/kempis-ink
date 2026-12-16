@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" width="120" height="96" fill="none">
+  <!-- Ground hairline -->
+  <line x1="22" y1="82" x2="98" y2="82" stroke="#2D2D36" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Glass Inkwell body (faceted octagonal bottle) -->
+  <path d="M36 55 L42 50 L62 50 L68 55 L70 77 C70 79.8 67.8 82 65 82 L39 82 C36.2 82 34 79.8 34 77 Z"
+        fill="#1F1F26" stroke="#3C3C48" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Subtle inner ink pool -->
+  <path d="M36.5 64 L67.5 64 L68.5 76.5 C68.5 78.6 66.9 80 64.8 80 L39.2 80 C37.1 80 35.5 78.6 35.5 76.5 Z"
+        fill="#272730"/>
+  <!-- Inkwell neck & collar rim -->
+  <rect x="44" y="43" width="16" height="7" rx="1" fill="#1F1F26" stroke="#3C3C48" stroke-width="1.5"/>
+  <rect x="41.5" y="40" width="21" height="3.5" rx="1.5" fill="#25252E" stroke="#464654" stroke-width="1.4"/>
+  <!-- Subtle glass highlight stroke -->
+  <line x1="40" y1="56" x2="39" y2="75" stroke="#464654" stroke-width="1.1" stroke-linecap="round"/>
+
+  <!-- Feather Quill resting inside inkwell neck, sweeping upward right -->
+  <!-- Quill shaft (rachis) -->
+  <path d="M51 50 C55 41 64 29 88 12"
+        stroke="#4D4D5C" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Nib tip dipped into collar -->
+  <path d="M50 51.5 L53.5 46" stroke="#5A5A6A" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Feather vane (delicate silhouette with subtle splits) -->
+  <path d="M58 40
+           C56 31 61 21 71 15
+           C77 11.5 84 10 92 9
+           C90 15 86 20 82 23
+           L78 24.5
+           L81 26
+           C76 31 70 35 64 38.5
+           Z"
+        fill="#23232B" stroke="#464654" stroke-width="1.35" stroke-linejoin="round"/>
+
+  <!-- Delicate feather barb lines -->
+  <line x1="65" y1="30" x2="62" y2="23" stroke="#3A3A46" stroke-width="1" stroke-linecap="round"/>
+  <line x1="71" y1="24" x2="68" y2="17.5" stroke="#3A3A46" stroke-width="1" stroke-linecap="round"/>
+  <line x1="77" y1="19" x2="75" y2="13.5" stroke="#3A3A46" stroke-width="1" stroke-linecap="round"/>
+</svg>

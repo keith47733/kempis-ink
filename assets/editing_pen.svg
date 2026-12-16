@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" fill="none">
+  <!-- Clean calligraphic pen / pencil icon centered at y=8.0 inside 16x16 box -->
+  <path d="M11.6 2.4 L13.8 4.6 L5.8 12.6 L2.6 13.6 L3.6 10.4 Z"
+        fill="#23365E" stroke="#7EB2FF" stroke-width="1.35" stroke-linejoin="round"/>
+  <line x1="9.9" y1="4.1" x2="12.1" y2="6.3" stroke="#7EB2FF" stroke-width="1.25" stroke-linecap="round"/>
+</svg>
